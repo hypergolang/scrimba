@@ -1,0 +1,14 @@
+<html>
+	<head>
+		<script
+			defer
+			src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"
+		></script>
+	</head>
+	<body>
+		<div x-data="{ isOpen: true }">
+			<button @click=" isOpen = !isOpen ">Toggle</button>
+			<h1 x-show="isOpen">index.html</h1>
+		</div>
+	</body>
+</html>
